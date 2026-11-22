@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-15T15:05:10.3135Z",
-  "total_users": 83,
+  "generated_at": "2026-11-22T15:05:11.188576Z",
+  "total_users": 82,
   "products": [
     {
       "id": "browser-api-client",
@@ -826,6 +826,46 @@
     },
     {
       "timestamp": "2026-11-15T15:05:06.145959Z",
+      "product_id": "json-viewer-pro",
+      "cws_id": "iodhhjpjemdfmmfffmejfnbbjbfafoac",
+      "name": "JSON Viewer Pro",
+      "users": 21,
+      "rating": 0,
+      "reviews": 0,
+      "version": "0.9.0"
+    },
+    {
+      "timestamp": "2026-11-22T15:05:07.280782Z",
+      "product_id": "browser-api-client",
+      "cws_id": "gnfhfenegmjdjlfclcabfmajgaiaheij",
+      "name": "Browser API Client",
+      "users": 34,
+      "rating": 0,
+      "reviews": 0,
+      "version": "0.7.0"
+    },
+    {
+      "timestamp": "2026-11-22T15:05:07.280782Z",
+      "product_id": "cookie-devtools",
+      "cws_id": "pgohmdladleifefhobididhhlmjcknjl",
+      "name": "Cookie DevTools",
+      "users": 16,
+      "rating": 5,
+      "reviews": 1,
+      "version": "0.7.1"
+    },
+    {
+      "timestamp": "2026-11-22T15:05:07.280782Z",
+      "product_id": "devtools-pro",
+      "cws_id": "lbgjfgdjjeiajkkcppdnclmkicihehkf",
+      "name": "DevTools Pro",
+      "users": 11,
+      "rating": 0,
+      "reviews": 0,
+      "version": "0.7.0"
+    },
+    {
+      "timestamp": "2026-11-22T15:05:07.280782Z",
       "product_id": "json-viewer-pro",
       "cws_id": "iodhhjpjemdfmmfffmejfnbbjbfafoac",
       "name": "JSON Viewer Pro",
