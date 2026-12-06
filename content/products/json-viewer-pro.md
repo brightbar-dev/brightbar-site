@@ -38,7 +38,7 @@ Paste JSON, open a file or drop one — JSON, JSON with comments and NDJSON — 
 
 ## Private, and you can check
 
-No tracking, analytics, ads or donation popups, and no network requests of its own. It's open source, and every build runs an automated check that fails if the code contains a network API, a remote address or code built from strings. Hovering an image URL shows a thumbnail loaded from that address; you can turn previews off in the options. Chrome shows "Read and change all your data on all websites" at install because recognising a JSON response means looking at every page you open; on ordinary pages the extension checks the content type and stops. See the [privacy policy](/privacy/json-viewer-pro).
+No tracking, analytics, ads or donation popups, and no network requests of its own. Its source is available on GitHub, and every build runs an automated check that fails if the code contains a network API, a remote address or code built from strings. Hovering an image URL shows a thumbnail loaded from that address; you can turn previews off in the options. Chrome shows "Read and change all your data on all websites" at install because recognising a JSON response means looking at every page you open; on ordinary pages the extension checks the content type and stops. See the [privacy policy](/privacy/json-viewer-pro).
 
 ## Also from Brightbar
 
