@@ -35,7 +35,7 @@ A REST client and API tester that opens in a full browser tab. Build a request, 
 
 ## Private by design
 
-No account, no sign-in and no pairing with a desktop app — ever. No tracking and no analytics. Your requests, tokens, collections and history are stored only in your browser, and requests go straight from your browser to the API you choose. See the [privacy policy](/privacy/browser-api-client) for exactly what each permission is used for.
+No account, no sign-in and no pairing with a desktop app — ever. No tracking and no analytics. Your requests, tokens, collections and history are stored only in your browser, and requests go straight from your browser to the API you choose. Browsers stop page scripts from setting the Cookie, Origin, Referer and Host headers, so the extension uses one extra permission (`declarativeNetRequestWithHostAccess`) to set them on the single request you press Send on, only for sites it already has access to; it reads nothing, changes no other traffic and adds no new install warning. See the [privacy policy](/privacy/browser-api-client) for exactly what each permission is used for.
 
 ## Also from Brightbar
 

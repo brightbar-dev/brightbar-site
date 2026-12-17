@@ -9,7 +9,7 @@
 <body>
   <p><a href="/">&larr; brightbar.dev</a></p>
   <h1>Privacy Policy — Browser API Client</h1>
-  <p class="updated">Last updated: 2026-09-24</p>
+  <p class="updated">Last updated: 2026-12-06</p>
 
   <h2>Data Collection</h2>
   <p>Browser API Client does <strong>not</strong> collect, transmit, or share any personal data.</p>
@@ -18,10 +18,11 @@
   <ul>
     <li><strong>storage</strong>: Used to save your request history, environments, collections, and preferences locally on your device, and a small counter so that the extension asks for a store review at most once, and only after real use: how many requests got a response, on how many days, and whether you have answered the request. The counter holds nothing about your requests and never leaves your device.</li>
     <li><strong>host_permissions (&lt;all_urls&gt;)</strong>: Required to send HTTP requests to any API endpoint. The extension acts as an HTTP client — it must be able to reach any URL you choose to test. Requests are only sent when you explicitly click "Send".</li>
+    <li><strong>declarativeNetRequestWithHostAccess</strong>: Browsers do not let page scripts set the <code>Cookie</code>, <code>Origin</code>, <code>Referer</code> and <code>Host</code> headers on a request. When you type one of them on a request, this permission lets Browser API Client set it on that one request: just before you press Send it adds a single temporary rule limited to that request's exact URL and to requests made by the extension's own tab, and removes the rule as soon as the response headers arrive (also if the request fails or you cancel it). It works only on sites the extension already has access to (the host permission above). It does not read your requests or responses, it does not change any other traffic, and it adds no new install warning. The values are the ones you typed, sent only to the address you chose, and kept like any other header you type: in your drafts, collections and history on your device.</li>
   </ul>
 
   <h2>How API Requests Work</h2>
-  <p>When you send an API request, it is executed directly from your browser's background service worker. The request goes from your browser to the target URL you specified — no proxy, no intermediary server. Request and response data stays in your browser.</p>
+  <p>When you send an API request, it is executed directly from the extension's own page in your browser tab. The request goes from your browser to the target URL you specified — no proxy, no intermediary server. Request and response data stays in your browser.</p>
 
   <h2>What the extension does NOT do</h2>
   <ul>
