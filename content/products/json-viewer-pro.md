@@ -50,4 +50,5 @@ No tracking, analytics, ads or donation popups, and no network requests of its o
 
 - [Install from Chrome Web Store](https://chromewebstore.google.com/detail/json-viewer-pro/iodhhjpjemdfmmfffmejfnbbjbfafoac)
 - [Source on GitHub](https://github.com/brightbar-dev/json-viewer-pro)
+- [Release notes for every version](https://github.com/brightbar-dev/json-viewer-pro/releases)
 - [Privacy Policy](/privacy/json-viewer-pro)

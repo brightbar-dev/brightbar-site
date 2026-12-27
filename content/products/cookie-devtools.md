@@ -47,4 +47,5 @@ Chrome shows "Read and change all your data on all websites" when you add Cookie
 
 - [Install from Chrome Web Store](https://chromewebstore.google.com/detail/cookie-devtools/pgohmdladleifefhobididhhlmjcknjl)
 - [Source on GitHub](https://github.com/brightbar-dev/cookie-devtools)
+- [Release notes for every version](https://github.com/brightbar-dev/cookie-devtools/releases)
 - [Privacy Policy](/privacy/cookie-devtools)

@@ -47,4 +47,5 @@ No account, no sign-in and no pairing with a desktop app — ever. No tracking a
 
 - [Install from Chrome Web Store](https://chromewebstore.google.com/detail/browser-api-client/gnfhfenegmjdjlfclcabfmajgaiaheij)
 - [Source on GitHub](https://github.com/brightbar-dev/browser-api-client)
+- [Release notes for every version](https://github.com/brightbar-dev/browser-api-client/releases)
 - [Privacy Policy](/privacy/browser-api-client)

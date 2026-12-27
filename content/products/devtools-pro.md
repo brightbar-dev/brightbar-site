@@ -44,4 +44,5 @@ No tracking, no analytics, no account. The extension requests no host permission
 
 - [Install from Chrome Web Store](https://chromewebstore.google.com/detail/devtools-pro/lbgjfgdjjeiajkkcppdnclmkicihehkf)
 - [Source on GitHub](https://github.com/brightbar-dev/devtools-pro)
+- [Release notes for every version](https://github.com/brightbar-dev/devtools-pro/releases)
 - [Privacy Policy](/privacy/devtools-pro)
